@@ -21,6 +21,5 @@ for a in range(1, n):
                     continue
                 if grid[i][j] + grid[x1][y1] + grid[x2][y2] + grid[x3][y3] == "####":
                     res +=1
-        b -= 1
-        
+
 print(res)
